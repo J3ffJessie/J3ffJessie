@@ -1,3 +1,5 @@
+<p align="center"><img src="/botman-banner.png" alt="Botman brand header" width="700px" /></p>
+
 <h1 align="center">Hi 👋, I'm Jeff</h1>
 <h3 align="center">A JavaScript Developer passionate about helping others.</h3>
 <br>
