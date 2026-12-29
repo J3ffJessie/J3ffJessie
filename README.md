@@ -86,13 +86,13 @@ JSON         0 secs          ░░░░░░░░░░░░░░░░░
 
 <!--RECENT_ACTIVITY:start-->
 
-1. ❗️ Opened issue [#48](https://github.com/J3ffJessie/discordSummarizer/issues/48) in [J3ffJessie/discordSummarizer](https://github.com/J3ffJessie/discordSummarizer)
-2. ⭐ Starred [lawrencedcodes/vibes](https://github.com/lawrencedcodes/vibes)
-3. ⭐ Starred [J3ffJessie/ShopAlong](https://github.com/J3ffJessie/ShopAlong)
-4. ❗️ Opened issue [#47](https://github.com/J3ffJessie/discordSummarizer/issues/47) in [J3ffJessie/discordSummarizer](https://github.com/J3ffJessie/discordSummarizer)
-5. ❗️ Opened issue [#46](https://github.com/J3ffJessie/discordSummarizer/issues/46) in [J3ffJessie/discordSummarizer](https://github.com/J3ffJessie/discordSummarizer)
+1. ❗️ Opened issue [#20052](https://github.com/omacom/omarchy-plugin-marketplace/issues/20052) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
+2. ❗️ Opened issue [#48](https://github.com/J3ffJessie/discordSummarizer/issues/48) in [J3ffJessie/discordSummarizer](https://github.com/J3ffJessie/discordSummarizer)
+3. ⭐ Starred [lawrencedcodes/vibes](https://github.com/lawrencedcodes/vibes)
+4. ⭐ Starred [J3ffJessie/ShopAlong](https://github.com/J3ffJessie/ShopAlong)
+5. ❗️ Opened issue [#47](https://github.com/J3ffJessie/discordSummarizer/issues/47) in [J3ffJessie/discordSummarizer](https://github.com/J3ffJessie/discordSummarizer)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 28th, 2026, 5:58:50 PM
+Last Updated: Tuesday, December 29th, 2026, 1:28:17 AM
 <!--RECENT_ACTIVITY:last_update_end-->
