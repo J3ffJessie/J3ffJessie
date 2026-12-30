@@ -44,15 +44,15 @@ I build ServiceNow apps by day, and Discord bots, desktop tools and community ap
 
 <!--RECENT_ACTIVITY:start-->
 
-1. 🔱 Forked [J3ffJessie/omarchy-plugin-omacodesnap](https://github.com/J3ffJessie/omarchy-plugin-omacodesnap) from [keithrowell/omarchy-plugin-omacodesnap](https://github.com/keithrowell/omarchy-plugin-omacodesnap)
-2. 💬 Commented on [#20052](https://github.com/omacom/omarchy-plugin-marketplace/issues/20052#issuecomment-8189980322) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
-3. 💬 Commented on [#20052](https://github.com/omacom/omarchy-plugin-marketplace/issues/20052#issuecomment-8188412462) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
-4. 💬 Commented on [#20052](https://github.com/omacom/omarchy-plugin-marketplace/issues/20052#issuecomment-8187659336) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
-5. ❗️ Opened issue [#20052](https://github.com/omacom/omarchy-plugin-marketplace/issues/20052) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
+1. ❗️ Opened issue [#26](https://github.com/keithrowell/omarchy-plugin-omacodesnap/issues/26) in [keithrowell/omarchy-plugin-omacodesnap](https://github.com/keithrowell/omarchy-plugin-omacodesnap)
+2. 💪 Opened PR [#15](undefined) in [J3ffJessie/J3ffJessie](https://github.com/J3ffJessie/J3ffJessie)
+3. 💪 Opened PR [#25](undefined) in [keithrowell/omarchy-plugin-omacodesnap](https://github.com/keithrowell/omarchy-plugin-omacodesnap)
+4. 🔱 Forked [J3ffJessie/omarchy-plugin-omacodesnap](https://github.com/J3ffJessie/omarchy-plugin-omacodesnap) from [keithrowell/omarchy-plugin-omacodesnap](https://github.com/keithrowell/omarchy-plugin-omacodesnap)
+5. 💬 Commented on [#20052](https://github.com/omacom/omarchy-plugin-marketplace/issues/20052#issuecomment-8189980322) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 29th, 2026, 4:51:03 PM
+Last Updated: Wednesday, December 30th, 2026, 1:28:52 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## 📫 Find me
